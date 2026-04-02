@@ -1,0 +1,13 @@
+"""ptf Python wheel — migrated from rules/ptf.mk."""
+
+load("//rules/bazel/wheel:wheel.bzl", "sonic_wheel")
+
+package(default_visibility = ["//visibility:public"])
+
+sonic_wheel(
+    name = "ptf_wheel",
+    distribution = "ptf",
+    version = "0.9.3",
+    summary = "Packet Test Framework for data plane testing.",
+    visibility = ["//visibility:public"],
+)
